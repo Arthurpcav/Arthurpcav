@@ -1,5 +1,5 @@
 ### Olá, Sou Arthur Carvalho 👋
-Atualmente atuo como **Software Engineer Trainee na Sydle**, onde tenho a oportunidade de desenvolver minhas habilidades em engenharia de software, aprendendo na prática sobre boas práticas de programação, arquitetura de sistemas e metodologias ágeis.  
+Atualmente atuo como **Software Engineer Trainee na Sydle**, onde tenho a oportunidade de desenvolver minhas habilidades, aprendendo na prática sobre boas práticas de programação, arquitetura de sistemas e metodologias ágeis.  
 
 Sou estudante de **Sistemas de Informação na Universidade Federal de Minas Gerais (UFMG)** e busco constantemente expandir meus conhecimentos em tecnologias modernas. <div>
   <a href="https://instagram.com/Arthurpcav/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
