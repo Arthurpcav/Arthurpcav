@@ -7,4 +7,4 @@ Arquiteto de soluções na **SYDLE** e entusiasta de tecnologia. Nas horas livre
 - **App para macOS** que agenda scripts e agentes de IA pela barra de menu, em Swift
 - **Auditor de acessibilidade** para sites com ajuda de IA, em TypeScript (protótipo)
 
-[LinkedIn](https://www.linkedin.com/in/arthurpcarvalho/)
+**Vamos conversar?** Me chame no [LinkedIn](https://www.linkedin.com/in/arthurpcarvalho/).
